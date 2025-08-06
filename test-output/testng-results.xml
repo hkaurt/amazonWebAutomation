@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-02T10:38:19 EDT" name="Suite" finished-at="2025-07-02T10:38:45 EDT" duration-ms="26379">
+    <groups>
+    </groups>
+    <test started-at="2025-07-02T10:38:19 EDT" name="chromeTest" finished-at="2025-07-02T10:38:45 EDT" duration-ms="26379">
+      <class name="amazonregressiontestsuite.AddProductAndCheckoutAsValidUserTest">
+        <test-method is-config="true" signature="launchSite(java.lang.String)[pri:0, instance:amazonregressiontestsuite.AddProductAndCheckoutAsValidUserTest@2a3b5b47]" started-at="2025-07-02T10:38:20 EDT" name="launchSite" finished-at="2025-07-02T10:38:23 EDT" duration-ms="3059" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchSite -->
+        <test-method signature="verifyValidUserSuccessfullySearchAddProductAndCheckout(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:amazonregressiontestsuite.AddProductAndCheckoutAsValidUserTest@2a3b5b47]" started-at="2025-07-02T10:38:23 EDT" name="verifyValidUserSuccessfullySearchAddProductAndCheckout" data-provider="amazonData" finished-at="2025-07-02T10:38:44 EDT" duration-ms="20682" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://amazon.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dummyacct123123123@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[dummyPassword@123]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Hard disks]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Seagate BarraCuda]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2TB]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [2 TB] but found [8 TB]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [2 TB] but found [8 TB]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at amazonregressiontestsuite.AddProductAndCheckoutAsValidUserTest.verifyValidUserSuccessfullySearchAddProductAndCheckout(AddProductAndCheckoutAsValidUserTest.java:63)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidUserSuccessfullySearchAddProductAndCheckout -->
+        <test-method is-config="true" signature="end()[pri:0, instance:amazonregressiontestsuite.AddProductAndCheckoutAsValidUserTest@2a3b5b47]" started-at="2025-07-02T10:38:44 EDT" name="end" finished-at="2025-07-02T10:38:45 EDT" duration-ms="1459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- end -->
+      </class> <!-- amazonregressiontestsuite.AddProductAndCheckoutAsValidUserTest -->
+    </test> <!-- chromeTest -->
+  </suite> <!-- Suite -->
+</testng-results>
